@@ -56,6 +56,7 @@ function App() {
           <a href="#features">Funcionalidades</a>
           <a href="#depoimentos">Depoimentos</a>
           <a href="#planos">Planos</a>
+          <a href={`${APP_URL}/blog`}>Blog</a>
         </div>
 
         <div className="nav-actions">
@@ -371,6 +372,7 @@ function App() {
         <nav className="f-links" aria-label="Links institucionais">
           <a href="#features">Funcionalidades</a>
           <a href="#planos">Planos</a>
+          <a href={`${APP_URL}/blog`}>Blog</a>
           <a href="#">Privacidade</a>
           <a href="#">Contato</a>
         </nav>
