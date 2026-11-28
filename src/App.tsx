@@ -175,11 +175,11 @@ function App() {
           <div className="compare-wrap">
             <div className="c-card bad fx-glow">
               <div className="c-head b">IA genérica</div>
-              <div className="c-row"><span className="c-ico" style={{ color: '#3A3A4A' }}>x</span><span className="c-txt">Responde com confiança mesmo sem base legal</span></div>
-              <div className="c-row"><span className="c-ico" style={{ color: '#3A3A4A' }}>x</span><span className="c-txt">Não cita artigo nem instrução normativa</span></div>
-              <div className="c-row"><span className="c-ico" style={{ color: '#3A3A4A' }}>x</span><span className="c-txt">Pode estar desatualizado sobre a reforma de 2025</span></div>
-              <div className="c-row"><span className="c-ico" style={{ color: '#3A3A4A' }}>x</span><span className="c-txt">Não avisa quando a legislação ainda não foi publicada</span></div>
-              <div className="c-row"><span className="c-ico" style={{ color: '#3A3A4A' }}>x</span><span className="c-txt">Genérico demais para tomada de decisao fiscal</span></div>
+              <div className="c-row"><span className="c-ico" style={{ color: 'var(--text-dim)' }}>x</span><span className="c-txt">Responde com confiança mesmo sem base legal</span></div>
+              <div className="c-row"><span className="c-ico" style={{ color: 'var(--text-dim)' }}>x</span><span className="c-txt">Não cita artigo nem instrução normativa</span></div>
+              <div className="c-row"><span className="c-ico" style={{ color: 'var(--text-dim)' }}>x</span><span className="c-txt">Pode estar desatualizado sobre a reforma de 2025</span></div>
+              <div className="c-row"><span className="c-ico" style={{ color: 'var(--text-dim)' }}>x</span><span className="c-txt">Não avisa quando a legislação ainda não foi publicada</span></div>
+              <div className="c-row"><span className="c-ico" style={{ color: 'var(--text-dim)' }}>x</span><span className="c-txt">Genérico demais para tomada de decisao fiscal</span></div>
             </div>
 
             <div className="c-card good fx-glow">
@@ -240,7 +240,7 @@ function App() {
               </div>
             </div>
             <div className="t-card">
-              <p className="t-text">No Orbite, encontro respostas fiscais e <strong>referências legais reunidas em uma ferramenta voltada à rotina contabil</strong>. Isso facilita a consulta no dia a dia.</p>
+              <p className="t-text">No Orbite, encontro respostas fiscais e <strong>referências legais reunidas em uma ferramenta voltada à rotina contábil</strong>. Isso facilita a consulta no dia a dia.</p>
               <div className="t-auth">
                 <div className="t-av">CS</div>
                 <div>

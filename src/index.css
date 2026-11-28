@@ -7,7 +7,7 @@
   --border-amber: rgba(245, 158, 11, 0.3);
   --text: #f0f0f0;
   --text-sec: #8d8796;
-  --text-dim: #6f6878;
+  --text-dim: #8a8494;
   --amber: #f59e0b;
   --amber2: #e8820a;
   --amber-soft: #fcd34d;
@@ -27,7 +27,7 @@
   --text-sec: #5d5864;
   --text-dim: #6f6876;
   /* No tema claro o âmbar precisa ser mais escuro para ser legível sobre branco */
-  --amber: #b06a00;
+  --amber: #9a5b00;
   --amber2: #995a00;
   --amber-soft: #8f5300;
   --amber-tint: rgba(217, 141, 29, 0.1);
