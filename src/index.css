@@ -6,8 +6,8 @@
   --border: rgba(255, 255, 255, 0.07);
   --border-amber: rgba(245, 158, 11, 0.3);
   --text: #f0f0f0;
-  --text-sec: #666070;
-  --text-dim: #2a2830;
+  --text-sec: #8d8796;
+  --text-dim: #6f6878;
   --amber: #f59e0b;
   --amber2: #e8820a;
   --amber-soft: #fcd34d;
@@ -25,10 +25,11 @@
   --border-amber: rgba(193, 116, 10, 0.28);
   --text: #17151b;
   --text-sec: #5d5864;
-  --text-dim: #a59aa7;
-  --amber: #d98d1d;
-  --amber2: #bf6f00;
-  --amber-soft: #f6c464;
+  --text-dim: #6f6876;
+  /* No tema claro o âmbar precisa ser mais escuro para ser legível sobre branco */
+  --amber: #b06a00;
+  --amber2: #995a00;
+  --amber-soft: #8f5300;
   --amber-tint: rgba(217, 141, 29, 0.1);
   --nav-bg: rgba(255, 255, 255, 0.82);
   --nav-surface: rgba(255, 255, 255, 0.96);
@@ -285,7 +286,7 @@ a {
 }
 
 .hero-h1 .dim {
-  color: rgba(240, 240, 240, 0.72);
+  color: color-mix(in srgb, var(--text) 72%, transparent);
 }
 
 .hero-h1 .hot {
@@ -716,6 +717,10 @@ a {
 .feat-pill.live {
   background: rgba(34, 197, 94, 0.12);
   color: #75d49d;
+}
+
+:root[data-theme='light'] .feat-pill.live {
+  color: #15803d;
 }
 
 .feat-pill.soon {
